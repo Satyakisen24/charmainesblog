@@ -476,6 +476,121 @@ header.site-header {
   transform: rotate(90deg);
 }
 
+/* Images & Media Galleries */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.media-frame {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-glass);
+  background: rgba(10, 8, 21, 0.75);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.media-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-normal);
+}
+
+.media-frame:hover img {
+  transform: scale(1.02);
+}
+
+.media-caption {
+  padding: 0.75rem 1rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-subtle);
+  text-align: center;
+}
+
+.portrait-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1.25rem;
+}
+
+.portrait-pair .media-frame img {
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.doc-preview {
+  display: block;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--border-glass);
+  margin-top: 1rem;
+  background: #0d0a1a;
+}
+
+.doc-preview img {
+  width: 100%;
+  max-height: 440px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+.book-cover {
+  width: 100%;
+  height: 210px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  margin-bottom: 1.15rem;
+  border: 1px solid var(--border-subtle);
+  background: rgba(10, 8, 21, 0.9);
+}
+
+.book-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-normal);
+}
+
+.card:hover .book-cover img {
+  transform: scale(1.04);
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+.gallery-grid .media-frame img {
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.hero-portrait-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 2.5rem;
+  align-items: center;
+  text-align: left;
+}
+
+@media (max-width: 860px) {
+  .hero-portrait-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-portrait-grid .hero-actions {
+    justify-content: center;
+  }
+}
+
 /* Feature Showcase */
 .showcase-box {
   background: linear-gradient(135deg, rgba(25, 20, 51, 0.8) 0%, rgba(18, 14, 36, 0.95) 100%);
