@@ -18,7 +18,7 @@ This codebase replaces heavy CMS bloat with an ultra-lightweight architecture (<
 ├── sitemap.xml              # XML Sitemap for search engines (Google, Bing)
 ├── robots.txt               # Crawler instructions
 ├── CNAME                    # Domain configuration (www.charmainesblog.com)
-├── pdfs/                    # 18 downloaded PDF books, guides, and readings
+├── pdfs/                    # 16 unique downloaded PDF books, guides, and readings
 ├── html/                    # Original raw Wix HTML backups
 └── markdown/                # Raw text backups of all website content
 ```

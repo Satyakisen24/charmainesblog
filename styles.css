@@ -379,6 +379,35 @@ header.site-header {
   padding-top: 1.5rem;
 }
 
+.btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.works-list {
+  list-style: none;
+  margin: 1rem 0 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.5rem 1.25rem;
+}
+
+.works-list li {
+  color: var(--text-muted);
+  font-size: 0.96rem;
+  padding-left: 1.25rem;
+  position: relative;
+}
+
+.works-list li::before {
+  content: '✦';
+  position: absolute;
+  left: 0;
+  color: var(--gold-primary);
+  font-size: 0.85rem;
+}
+
 /* Feature Showcase */
 .showcase-box {
   background: linear-gradient(135deg, rgba(25, 20, 51, 0.8) 0%, rgba(18, 14, 36, 0.95) 100%);

@@ -51,19 +51,11 @@ $downloads = @(
     },
     @{
         Url = "https://www.charmainesblog.com/_files/ugd/eebdf3_0bac377a04764935bb09c4bc021e8f7d.pdf"
-        Path = "pdfs/new_age_bible_story_package.pdf"
+        Path = "pdfs/new_age_bible_book2.pdf"
     },
     @{
         Url = "https://www.charmainesblog.com/_files/ugd/eebdf3_d38066798d7b4631a92034e6eab00c41.pdf"
-        Path = "pdfs/new_age_bible_story_standalone.pdf"
-    },
-    @{
-        Url = "https://www.charmainesblog.com/_files/ugd/eebdf3_a0dcda50bc2641ebba58a506a4c4c1a8.pdf"
-        Path = "pdfs/lottery_winnings_alt.pdf"
-    },
-    @{
-        Url = "https://www.charmainesblog.com/_files/ugd/eebdf3_5d9fa82b723244c598ddb6bc07c7a8e0.pdf"
-        Path = "pdfs/spell_protection_alt.pdf"
+        Path = "pdfs/lottery_winnings_karmically_short.pdf"
     },
     @{
         Url = "https://www.charmainesblog.com/_files/ugd/eebdf3_fd010d6797c448368e969a9e6d03edee.pdf"
