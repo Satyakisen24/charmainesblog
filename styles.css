@@ -408,6 +408,74 @@ header.site-header {
   font-size: 0.85rem;
 }
 
+.works-list a {
+  color: var(--text-main);
+  text-decoration: underline;
+  text-decoration-color: rgba(229, 193, 88, 0.4);
+  text-underline-offset: 3px;
+}
+
+.works-list a:hover {
+  color: var(--gold-primary);
+}
+
+.detail-card {
+  background: rgba(10, 8, 21, 0.72);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+}
+
+.detail-card h3 {
+  color: var(--gold-light);
+  margin-bottom: 0.85rem;
+}
+
+.detail-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.meta-pill {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-full);
+  padding: 0.35rem 0.9rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.reading-details {
+  margin-top: 1rem;
+}
+
+.reading-details summary {
+  cursor: pointer;
+  color: var(--gold-primary);
+  font-weight: 600;
+  font-size: 0.95rem;
+  list-style: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0;
+}
+
+.reading-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.reading-details summary::before {
+  content: '▸';
+  transition: transform var(--transition-fast);
+}
+
+.reading-details[open] summary::before {
+  transform: rotate(90deg);
+}
+
 /* Feature Showcase */
 .showcase-box {
   background: linear-gradient(135deg, rgba(25, 20, 51, 0.8) 0%, rgba(18, 14, 36, 0.95) 100%);
