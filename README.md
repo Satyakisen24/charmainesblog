@@ -11,8 +11,7 @@ This codebase replaces heavy CMS bloat with an ultra-lightweight architecture (<
 ```text
 ├── index.html               # Home page (Hero, about, consultation, readings)
 ├── vision.html              # Charmaine's Vision & Hydrogen Car initiative
-├── books-and-music.html     # Spiritual library & celebrity readings with live search
-├── elvis-presley.html       # Elvis Presley spiritual guidance & lyrics
+├── books-and-music.html     # Spiritual library, music lyrics & celebrity readings
 ├── styles.css               # Core design system, cosmic theme, & glassmorphism
 ├── main.js                  # Mobile drawer menu & search filter logic
 ├── sitemap.xml              # XML Sitemap for search engines (Google, Bing)
