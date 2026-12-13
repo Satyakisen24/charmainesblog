@@ -141,6 +141,61 @@ a:hover {
   margin-bottom: 1.25rem;
 }
 
+/* Top Spiritual Warfare Service Banner */
+.top-promo-banner {
+  background: linear-gradient(90deg, rgba(25, 20, 51, 0.98) 0%, rgba(42, 29, 75, 0.96) 50%, rgba(25, 20, 51, 0.98) 100%);
+  border-bottom: 1px solid rgba(229, 193, 88, 0.45);
+  box-shadow: 0 4px 24px rgba(229, 193, 88, 0.12);
+  padding: 0.85rem 1.5rem;
+}
+
+.top-promo-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.top-promo-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.top-promo-title {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--gold-light);
+  letter-spacing: 0.03em;
+}
+
+.top-promo-sub {
+  font-size: 0.92rem;
+  color: var(--text-main);
+}
+
+.top-promo-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.top-promo-price {
+  background: var(--gold-gradient);
+  color: #0d0a1a;
+  font-weight: 800;
+  font-size: 1.05rem;
+  padding: 0.42rem 1rem;
+  border-radius: var(--radius-full);
+  box-shadow: 0 2px 14px var(--gold-glow);
+  white-space: nowrap;
+}
+
 /* Header & Navigation */
 header.site-header {
   position: sticky;
@@ -746,8 +801,8 @@ footer.site-footer {
   }
 
   .nav-links {
-    position: fixed;
-    top: 70px;
+    position: absolute;
+    top: 100%;
     left: 0;
     width: 100%;
     background: rgba(10, 8, 21, 0.98);
@@ -757,12 +812,20 @@ footer.site-footer {
     padding: 2rem 1.5rem;
     gap: 1.5rem;
     border-bottom: 1px solid var(--border-glass);
-    transform: translateY(-150%);
-    transition: transform var(--transition-normal);
+    display: none;
   }
 
   .nav-links.open {
-    transform: translateY(0);
+    display: flex;
+  }
+
+  .top-promo-inner {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .top-promo-actions {
+    justify-content: center;
   }
 
   .nav-cta {
