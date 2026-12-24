@@ -431,6 +431,20 @@ header.site-header {
   padding: 1rem;
 }
 
+#bibleSeriesGrid .ref-book-card {
+  border: 2px solid var(--gold-primary);
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.38), 0 0 18px rgba(229, 193, 88, 0.18);
+}
+
+#bibleSeriesGrid .ref-book-card:hover {
+  border-color: var(--gold-light);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45), 0 0 26px rgba(229, 193, 88, 0.32);
+}
+
+#bibleSeriesGrid .ref-book-cover {
+  border: 2px solid var(--gold-primary);
+}
+
 .ref-book-cover {
   position: relative;
   width: 100%;
