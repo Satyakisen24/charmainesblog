@@ -448,7 +448,7 @@ header.site-header {
 .ref-book-cover {
   position: relative;
   width: 100%;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 601 / 775;
   background: #141024;
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-sm);
