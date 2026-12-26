@@ -913,6 +913,113 @@ img {
   color: #d1cde0;
 }
 
+/* Purple Click-to-Open Music Box (from CharmainesWorld.com) */
+.purple-music-box {
+  background: linear-gradient(135deg, #6816b9 0%, #4b1086 100%);
+  border: 2px solid #a855f7;
+  border-radius: var(--radius-md);
+  margin: 1.5rem 0 2.25rem;
+  box-shadow: 0 10px 30px rgba(104, 22, 185, 0.35);
+  overflow: hidden;
+}
+
+.purple-music-summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  color: #ffffff;
+  transition: background var(--transition-fast);
+}
+
+.purple-music-summary::-webkit-details-marker {
+  display: none;
+}
+
+.purple-music-summary:hover {
+  background: #621585;
+}
+
+.purple-music-title {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #ffffff;
+  display: block;
+}
+
+.purple-music-sub {
+  font-size: 0.9rem;
+  color: #e9d5ff;
+  display: block;
+  margin-top: 0.25rem;
+}
+
+.purple-music-toggle {
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: var(--radius-full);
+  padding: 0.45rem 1.05rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.purple-music-box[open] .purple-music-toggle {
+  background: var(--gold-gradient);
+  border-color: transparent;
+  color: #0d0a1a;
+}
+
+.purple-music-content {
+  background: #1a0b2e;
+  border-top: 1px solid rgba(168, 85, 247, 0.45);
+  padding: 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.25rem;
+}
+
+.purple-song-card {
+  background: rgba(104, 22, 185, 0.18);
+  border: 1px solid rgba(168, 85, 247, 0.42);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.purple-song-header {
+  background: #6816b9;
+  color: #ffffff;
+  padding: 0.75rem 1rem;
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  font-weight: 700;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.purple-song-body {
+  padding: 1rem 1.15rem;
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: #f3e8ff;
+}
+
+.purple-song-body p {
+  margin-bottom: 0.75rem;
+  color: #f3e8ff;
+}
+
+.purple-song-body p:last-child {
+  margin-bottom: 0;
+}
+
 /* Search Bar */
 .search-wrapper {
   margin-bottom: 2.5rem;
