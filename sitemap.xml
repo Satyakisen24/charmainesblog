@@ -14,7 +14,13 @@
   </url>
   <url>
     <loc>https://www.charmainesblog.com/books-and-music.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.charmainesblog.com/spell-removal.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>

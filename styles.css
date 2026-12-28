@@ -250,16 +250,17 @@ header.site-header {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 2rem;
+  gap: 1.35rem;
   list-style: none;
 }
 
 .nav-links a {
   color: var(--text-muted);
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   font-weight: 500;
   position: relative;
   padding: 0.4rem 0;
+  white-space: nowrap;
 }
 
 .nav-links a::after {
@@ -1129,7 +1130,7 @@ footer.site-footer {
 }
 
 /* Mobile Responsiveness */
-@media (max-width: 860px) {
+@media (max-width: 980px) {
   .mobile-menu-btn {
     display: block;
   }
